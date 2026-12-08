@@ -32,4 +32,5 @@ Bovenin kies je tussen **Zendweg Multiplayer** en **RF Lab**; het gekozen onderd
 | v1.3 | Weer per locatie (6 situaties) en ruimtestorm; willekeurig verloop of handmatig te kiezen |
 | v1.4 | RF Lab (voorheen SHF Modulation Lab) toegevoegd; bovenin kiezen tussen Zendweg en RF Lab |
 | v1.5 | Niet-gekozen onderdeel bovenin kleiner maar in kleur |
-| v1.4 | Overal "operator" in plaats van "speler" |
+| v1.4 (dubbel) | Overal "operator" in plaats van "speler"; per ongeluk gebouwd op een oudere versie, waardoor de keuze Zendweg/RF Lab verdween |
+| v1.6 | Keuze Zendweg/RF Lab bovenin hersteld, in alle rollen (Grondstation, CCT200, Solo); "operator" blijft |
